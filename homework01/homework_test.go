@@ -123,6 +123,7 @@ func TestLongestCommonPrefix(t *testing.T) {
 		{"Example 1", []string{"flower", "flow", "flight"}, "fl"},
 		{"Example 2", []string{"dog", "racecar", "car"}, ""},
 		{"Example 3", []string{"a"}, "a"},
+		{"Example 4", []string{"a", ""}, ""},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
@@ -144,6 +145,7 @@ func TestPlusOne(t *testing.T) {
 		{"Example 2", []int{4, 3, 2, 1}, []int{4, 3, 2, 2}},
 		{"Example 3", []int{0}, []int{1}},
 		{"Example 4", []int{9}, []int{1, 0}},
+		{"Example 5", []int{9, 9, 9}, []int{1, 0, 0, 0}},
 	}
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
